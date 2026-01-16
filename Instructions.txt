@@ -1,0 +1,6 @@
+To run the File You need to install jupyter Notebook 
+then install all the packages of jupyter notebook espacially the numpy and matplotlibby writting pip install matplotlib in cmd window
+then open command window and write jupyter notebook it will open the window 
+choose the Assignment-4-ML file and open it 
+Now you need to run the code to see the output
+
